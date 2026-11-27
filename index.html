@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Daily Task List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="wrapper">
+    <h2>Daily Task List</h2>
+
+    <div class="input-row">
+      <input type="text" id="noteInput" placeholder="Write a task...">
+      <button class="btn save-btn" onclick="addNote()">Add</button>
+      <button class="btn clear-btn" onclick="clearAll()">Reset</button>
+    </div>
+
+    <ul id="itemList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+body {
+  background-color: #d8f3dc;
+  font-family: Tahoma, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.wrapper {
+  width: 430px;
+  background-color: white;
+  margin: 70px auto;
+  padding: 25px;
+  border-radius: 12px;
+  border: 2px solid #2d6a4f;
+  box-shadow: 4px 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+h2 {
+  text-align: center;
+  color: #1b4332;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.input-row {
+  margin-bottom: 20px;
+}
+
+input {
+  width: 55%;
+  padding: 8px;
+  border: 1.5px solid #74c69d;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+/* Saare buttons ka ek hi size aur style */
+.btn {
+  padding: 7px 12px;
+  font-size: 13px;
+  font-weight: bold;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+.save-btn {
+  background-color: #2d6a4f;
+}
+
+.clear-btn {
+  background-color: #52796f;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  background-color: #f0fdf4;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-left: 4px solid #2d6a4f;
+  border-radius: 5px;
+  font-size: 14px;
+  color: #222;
+  overflow: hidden;
+}
+
+.update-btn {
+  background-color: #e67e22;
+  float: right;
+  margin-left: 5px;
+}
+
+.remove-btn {
+  background-color: #c0392b;
+  float: right;
+}
